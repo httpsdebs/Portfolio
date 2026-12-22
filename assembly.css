@@ -1,0 +1,25 @@
+.categories:not([hidden]) {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.categories button {background:var(--wbs);color:var(--wf);border:1px solid;min-height:44px;padding:6px 14px;font:inherit;cursor:pointer}
+.categories [aria-pressed=true] {background:var(--wf);color:var(--wbs)}
+#lab li[hidden] {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  .building {position:relative}
+  .building::after {
+    content:"";position:absolute;inset:0;pointer-events:none;border:1px solid var(--wf);
+    background:repeating-linear-gradient(90deg,transparent 0 31px,var(--wf) 31px 32px);
+    animation:trace .78s var(--order) both;
+  }
+  .building, .unseal, dialog.cs[open] .cin {
+    animation:unseal .62s cubic-bezier(.2,.7,.24,1) var(--order,0s) backwards;
+  }
+  @keyframes trace {
+    from {opacity:0;clip-path:inset(0 100% 0 0)}
+    35% {opacity:.34;clip-path:inset(0)}
+    to {opacity:0}
+  }
+  @keyframes unseal {
+    from {clip-path:polygon(0 0,0 0,0 100%,0 100%);translate:0 10px}
+    55% {clip-path:polygon(0 0,88% 0,56% 100%,0 100%)}
+    to {clip-path:polygon(0 0,100% 0,100% 100%,0 100%);translate:0}
+  }
+}

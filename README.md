@@ -9,6 +9,10 @@
 Portfólio de projetos e experiências profissionais de Deborah Morales.<br>
 Explore estudos de dados, materiais de aula e experiências interativas.
 
+## Interação
+
+Na entrada e durante a rolagem, linhas de construção acompanham a montagem da apresentação, dos projetos e dos contadores. Em Laboratório, escolha Dados, Visual ou WebGL para revelar os experimentos da categoria. Os estudos de caso também abrem com uma máscara geométrica.
+
 ## Tecnologias
 
 HTML, CSS, JavaScript.
